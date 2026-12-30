@@ -1,0 +1,13 @@
+pub mod ai_copilot;
+pub mod automation_engine;
+pub mod calendar_service;
+pub mod confidence_engine;
+pub mod event_bus;
+pub mod lifestyle_engine;
+pub mod rule_engine;
+pub mod secrets;
+pub mod time_machine;
+pub mod travel_planner;
+pub mod wallpaper_manager;
+pub mod weather_ambient;
+pub mod window_manager;

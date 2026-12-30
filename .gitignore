@@ -1,0 +1,29 @@
+# Dependencies
+node_modules/
+dist/
+.vite/
+
+# Rust / Tauri
+src-tauri/target/
+src-tauri/gen/
+
+# Testing & Playwright
+playwright-report/
+test-results/
+coverage/
+
+# Packaging output
+Weather-v1.0.0/
+Weather-v2.0.0/
+
+# TypeScript incremental build info
+*.tsbuildinfo
+
+# Local OS / IDE / DB
+*.db
+*.db-wal
+*.db-shm
+.DS_Store
+Thumbs.db
+.env
+.env.local
